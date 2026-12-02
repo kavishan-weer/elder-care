@@ -29,11 +29,11 @@ export function renderFloorplan(activeRoom) {
           <path d="M0 0h14v14" fill="none" stroke="#d5dcd0" stroke-width="0.6" />
         </pattern>
         <filter id="plan-shadow" x="-6%" y="-6%" width="112%" height="118%">
-          <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1c3a31" flood-opacity="0.08" />
+          <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#3a342a" flood-opacity="0.08" />
         </filter>
         <linearGradient id="marker-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#2e604f" />
-          <stop offset="100%" stop-color="#17332a" />
+          <stop offset="0%" stop-color="#d9a05b" />
+          <stop offset="100%" stop-color="#a06a2f" />
         </linearGradient>
         <linearGradient id="sun-shaft-top" x1="0%" y1="0%" x2="0%" y2="100%">
           <stop offset="0%" stop-color="#fff8e3" stop-opacity="0.46" />
@@ -73,7 +73,7 @@ export function renderFloorplan(activeRoom) {
         <rect x="185" y="46" width="15" height="22" rx="2.5" fill="#b7ac8e" />
         <circle cx="63.5" cy="56" r="4" fill="#ece4c9" />
         <circle cx="192.5" cy="56" r="4" fill="#ece4c9" />
-        <circle cx="52" cy="32" r="2.3" fill="#739469" opacity="0.7" pointer-events="none" />
+        <circle cx="52" cy="32" r="2.3" fill="#9a8f7c" opacity="0.7" pointer-events="none" />
         <text x="128" y="152" text-anchor="middle">BEDROOM</text>
       </g>
 
@@ -94,8 +94,8 @@ export function renderFloorplan(activeRoom) {
         <rect x="254" y="84" width="20" height="28" rx="9" fill="#fdfdf9" stroke="#d2d8ca" />
         <rect x="299" y="82" width="22" height="31" rx="3" fill="#d3d8c9" />
         <ellipse cx="310" cy="94" rx="7" ry="8" fill="#fbfcf7" />
-        <circle cx="324" cy="30" r="2.3" fill="#739469" opacity="0.7" pointer-events="none" />
-        <text x="285" y="151" text-anchor="middle" style="font-size: 8px">BATHROOM</text>
+        <circle cx="324" cy="30" r="2.3" fill="#9a8f7c" opacity="0.7" pointer-events="none" />
+        <text x="285" y="151" text-anchor="middle">BATHROOM</text>
       </g>
 
       <!-- KITCHEN -->
@@ -124,7 +124,7 @@ export function renderFloorplan(activeRoom) {
         </g>
         <rect x="358" y="78" width="64" height="32" rx="4" fill="#baa986" />
         <path d="M361 81h58v26h-58Z" fill="#d6c7a8" />
-        <circle cx="488" cy="152" r="2.3" fill="#739469" opacity="0.7" pointer-events="none" />
+        <circle cx="488" cy="152" r="2.3" fill="#9a8f7c" opacity="0.7" pointer-events="none" />
         <text x="412" y="151" text-anchor="middle">KITCHEN</text>
       </g>
 
@@ -152,7 +152,7 @@ export function renderFloorplan(activeRoom) {
         <circle cx="157" cy="225" r="4" fill="#f9f6ea" />
         <rect x="228" y="196" width="18" height="64" rx="2.5" fill="#cac4ad" />
         <rect x="232" y="203" width="5" height="48" rx="1" fill="#77846c" />
-        <circle cx="258" cy="288" r="2.3" fill="#739469" opacity="0.7" pointer-events="none" />
+        <circle cx="258" cy="288" r="2.3" fill="#9a8f7c" opacity="0.7" pointer-events="none" />
         <text x="152" y="288" text-anchor="middle">LIVING ROOM</text>
         <g transform="translate(56 286)">
           <circle r="11" fill="#c7cead" />
@@ -180,7 +180,7 @@ export function renderFloorplan(activeRoom) {
         <rect x="339" y="211" width="90" height="44" rx="14" fill="#e1d4b9" />
         <ellipse cx="384" cy="234" rx="11" ry="7" fill="#f1ede0" />
         <path d="M381 233c-8-13 4-17 4-5 6-12 14-3 1 6" fill="#99a882" />
-        <circle cx="488" cy="288" r="2.3" fill="#739469" opacity="0.7" pointer-events="none" />
+        <circle cx="488" cy="288" r="2.3" fill="#9a8f7c" opacity="0.7" pointer-events="none" />
         <text x="386" y="289" text-anchor="middle">DINING ROOM</text>
         <circle cx="477" cy="190" r="10" fill="#c7cead" />
         <path d="M477 197v-14m0 8c-10-2-8-9-3.5-6.5m3.5 4c7-9 11-1 3 2" stroke="#7d9069" stroke-width="1.8" fill="none" />
@@ -196,8 +196,8 @@ export function renderFloorplan(activeRoom) {
         aria-pressed="${activeRoom === 'Hallway'}"
       >
         <rect class="room-floor" x="234" y="148" width="76" height="40" rx="10" fill="#eae8dc" stroke="#d5d3c5" stroke-width="1" />
-        <circle cx="244" cy="158" r="2" fill="#739469" opacity="0.7" pointer-events="none" />
-        <text x="272" y="171" text-anchor="middle" style="font-size: 7.5px">HALLWAY</text>
+        <circle cx="244" cy="158" r="2" fill="#9a8f7c" opacity="0.7" pointer-events="none" />
+        <text x="272" y="171" text-anchor="middle">HALLWAY</text>
       </g>
 
       <!-- Architectural Walls -->
@@ -225,11 +225,11 @@ export function renderFloorplan(activeRoom) {
 
       <!-- Eleanor's Live Presence Marker -->
       <g class="room-marker" id="room-marker" transform="${getMarkerTransform(activeRoom)}">
-        <circle class="pulse-outer" r="29" fill="#587654" fill-opacity="0.16" />
-        <circle class="pulse-inner" r="20" fill="#587654" fill-opacity="0.22" />
+        <circle class="pulse-outer" r="29" fill="#d9a05b" fill-opacity="0.16" />
+        <circle class="pulse-inner" r="20" fill="#d9a05b" fill-opacity="0.22" />
         <circle r="15.5" fill="url(#marker-grad)" stroke="#fefdfb" stroke-width="3" />
-        <text fill="#f7f6f0" font-size="10.5" font-weight="600" font-family="Manrope, sans-serif" text-anchor="middle" dy="3.5">E</text>
-        <circle cx="11.5" cy="-10.5" r="4.2" fill="#b49a67" stroke="#fefdfb" stroke-width="1.6" />
+        <text fill="#f7f6f0" font-size="12" font-weight="600" text-anchor="middle" dy="3.5">E</text>
+        <circle cx="11.5" cy="-10.5" r="4.2" fill="#c08a48" stroke="#fefdfb" stroke-width="1.6" />
       </g>
     </svg>
   `;

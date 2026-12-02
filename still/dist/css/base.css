@@ -1,0 +1,17 @@
+/* Still — Semantic defaults and shared accessibility primitives. */
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--surface-canvas); color: var(--ink-primary); font-size: 16px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100dvh; font-family: var(--font-sans); line-height: 1.5; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+button, select { font: inherit; color: inherit; }
+button, a, select { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button { border: 0; padding: 0; background: none; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+button, nav { user-select: none; -webkit-user-select: none; }
+:focus-visible { outline: 2px solid #466d3c; outline-offset: 4px; }
+h1, h2, h3, h4, p { margin: 0; }
+i, i[data-icon] { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-style: normal; }
+i svg { width: 19px; height: 19px; stroke: currentColor; stroke-width: 1.6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.tabular { font-variant-numeric: tabular-nums; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+@keyframes sheetSlideUp { from { opacity: .7; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes dialogIn { from { opacity: .5; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }

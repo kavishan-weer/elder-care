@@ -1,0 +1,10 @@
+{
+  "name": "still-care",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A luxury, mobile-first elder care product demonstration",
+  "scripts": {
+    "dev": "node server.cjs",
+    "check": "node --check server.cjs && node --check dist/sw.js && find dist/js -name '*.js' -print0 | xargs -0 -n1 node --check"
+  }
+}

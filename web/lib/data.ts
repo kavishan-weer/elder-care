@@ -60,7 +60,7 @@ export const INITIAL_ROUTINE: RoutineItem[] = [
   { id: "breakfast", time: "08:00", name: "Breakfast & medication", desc: "A nourishing start to the day", status: "done" },
   { id: "reading", time: "10:30", name: "A moment to unwind", desc: "Reading in the living room", status: "current" },
   { id: "lunch", time: "12:30", name: "Lunch time", desc: "A balanced, home-cooked meal", status: "upcoming" },
-  { id: "stroll", time: "15:00", name: "An afternoon stroll", desc: "A little movement & fresh air", status: "upcoming" },
+  { id: "stroll", time: "15:00", name: "Afternoon tea", desc: "Tea & favourite music in the living room", status: "upcoming" },
   { id: "dinner", time: "18:30", name: "Dinner & evening medication", desc: "Settle into a peaceful evening", status: "upcoming" },
   { id: "rest", time: "21:00", name: "Time to rest", desc: "Bedtime & a good night's sleep", status: "upcoming" },
 ];

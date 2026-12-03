@@ -6,7 +6,7 @@ export function formatTime(time24: string) {
   return `${h % 12 || 12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`;
 }
 export function activityIcon(id: string) {
-  return ({ wake: "sun", breakfast: "coffee", reading: "book", lunch: "coffee", stroll: "walk", dinner: "moon", rest: "moon" } as Record<string, string>)[id] ?? "calendar";
+  return ({ wake: "sun", breakfast: "coffee", reading: "book", lunch: "coffee", stroll: "coffee", dinner: "moon", rest: "moon" } as Record<string, string>)[id] ?? "calendar";
 }
 export function RoutineList({ items, onToggle, compact = false }: { items: RoutineItem[]; onToggle: (id: string) => void; compact?: boolean }) {
   const visible = compact ? items.filter(i => i.status !== "done").slice(0, 3) : items;

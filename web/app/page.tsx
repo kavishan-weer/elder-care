@@ -41,7 +41,18 @@ export default function Home() {
       if (saved) {
         if (TIME_ZONES[saved.elderZone]) setElderZone(saved.elderZone);
         if (TIME_ZONES[saved.viewerZone]) setViewerZone(saved.viewerZone);
-        if (Array.isArray(saved.routine) && saved.routine.length === INITIAL_ROUTINE.length && saved.routine.every((i: RoutineItem) => INITIAL_ROUTINE.some(original => original.id === i.id) && typeof i.name === "string" && typeof i.desc === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(i.time) && ["done", "current", "upcoming"].includes(i.status))) setRoutine(saved.routine);
+        if (Array.isArray(saved.routine) && saved.routine.length === INITIAL_ROUTINE.length && saved.routine.every((i: RoutineItem) => INITIAL_ROUTINE.some(original => original.id === i.id) && typeof i.name === "string" && typeof i.desc === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(i.time) && ["done", "current", "upcoming"].includes(i.status))) {
+          setRoutine(saved.routine.map((item: RoutineItem) => {
+            // Refresh the previous sample activity while keeping saved times and progress.
+            if (item.id !== "stroll") return item;
+            const indoorActivity = INITIAL_ROUTINE.find(activity => activity.id === item.id)!;
+            return {
+              ...item,
+              name: item.name === "An afternoon stroll" ? indoorActivity.name : item.name,
+              desc: item.desc === "A little movement & fresh air" ? indoorActivity.desc : item.desc,
+            };
+          }));
+        }
       }
     } catch { /* A new session can always use the sample day. */ }
     setReady(true);

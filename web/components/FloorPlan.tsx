@@ -60,8 +60,8 @@ export function FloorPlan({ activeRoom, onSelect }: FloorPlanProps) {
           <feDropShadow dx="0" dy="8" stdDeviation="10" floodColor="#455437" floodOpacity="0.10" />
         </filter>
         <linearGradient id="marker-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#87976e" />
-          <stop offset="100%" stopColor="#5b6d46" />
+          <stop offset="0%" stopColor="#28a38e" />
+          <stop offset="100%" stopColor="#12665e" />
         </linearGradient>
         <linearGradient id="sun-top" x1="0%" y1="0%" x2="0%" y2="100%">
           <stop offset="0%" stopColor="#fff6dd" stopOpacity="0.55" />
@@ -227,12 +227,12 @@ export function FloorPlan({ activeRoom, onSelect }: FloorPlanProps) {
 
       {/* Presence marker */}
       <g transform={`translate(${x} ${y})`} pointerEvents="none" className="transition-transform duration-500 ease-out">
-        <circle r={activeRoom === "Hallway" ? 22 : 26} fill="#87976e" fillOpacity="0.15" />
+        <circle r={activeRoom === "Hallway" ? 22 : 26} fill="#209581" fillOpacity="0.15" />
         <circle r="15.5" fill="url(#marker-grad)" stroke="#ffffff" strokeWidth="3" />
         <text fill="#ffffff" fontSize="12" fontWeight="600" textAnchor="middle" dy="3.5">
           E
         </text>
-        <circle cx="11.5" cy="-10.5" r="4.2" fill="#87976e" stroke="#ffffff" strokeWidth="1.6" />
+        <circle cx="11.5" cy="-10.5" r="4.2" fill="#209581" stroke="#ffffff" strokeWidth="1.6" />
       </g>
     </svg>
   );
